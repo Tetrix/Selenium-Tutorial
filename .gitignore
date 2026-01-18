@@ -1,0 +1,38 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ChromeDriver
+chromedriver
+chromedriver.exe
+
+# Screenshots from Selenium
+screenshot*.png
+*.png
+!inspect_element.png
+!search_bar_name.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+geckodriver.log

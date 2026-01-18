@@ -1,0 +1,11 @@
+# Selenium Tutorial dependencies
+
+# Core
+selenium>=4.15.0
+
+# Jupyter
+jupyter>=1.0.0
+notebook>=7.0.0
+
+# Optional: Automatic driver management
+webdriver-manager>=4.0.0
